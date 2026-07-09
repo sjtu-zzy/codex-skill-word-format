@@ -1,0 +1,4 @@
+interface:
+  display_name: "Word Format"
+  short_description: "Format Word docs without content edits."
+  default_prompt: "Use $word-format to format this .docx without changing content."
